@@ -4,14 +4,14 @@ Book-to-skill study companion for AI agents (Hermes, Claude, Cursor, any agent t
 
 Companion skill: [haanel-master-key](https://github.com/vladchatware/haanel-master-key) (Haanel 1916, public domain).
 
-## What each skill gives an agent
+## What this skill gives an agent
 
 The consciousness spectrum (contracted 3D wound-states → expanded 5D themes), 8 wound diagnostic cards with a shared schema (Trigger / Root Program / Coping Strategies / Physical Manifestation / Healing / New Narrative), and the 3-step practice: Awareness → Identify Root Program → Release & Replace.
 
 ## Install (Hermes Agent)
 
 ```bash
-hermes skills install vladchatware/the-inner-work
+hermes skills install vladchatware/the-inner-work/the-inner-work
 ```
 
 Any other agent: clone the repo and point your skill loader at `skills/<name>/SKILL.md`.
