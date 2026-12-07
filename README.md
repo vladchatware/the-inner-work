@@ -1,8 +1,6 @@
 # the-inner-work — Agent Skill
 
-Book-to-skill study companion for AI agents (Hermes, Claude, Cursor, any agent that reads markdown skills): **The Inner Work** — Mathew & Sarah Weiss. **Copyrighted book** — these are paraphrased study notes (quotes ≤ 2 sentences), not a reproduction.
-
-Companion skill: [the-master-key](https://github.com/vladchatware/the-master-key) (Haanel 1916, public domain).
+Book-to-skill study companion for AI agents (Hermes, Claude, Cursor, any agent that reads markdown skills): **The Inner Work** — Mathew & Sarah Weiss. A paraphrased study notes.
 
 ## What this skill gives an agent
 
